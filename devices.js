@@ -448,7 +448,7 @@ var devices_recommended = {
                          "ubiquiti-nanostation-loco-m2-xw": "M2 XW",
                          "ubiquiti-nanostation-loco-m5-xw": "M5 XW"},
     "NanoStation Loco M2 (XW)": "ubiquiti-nanostation-loco-m-xw",
-    "NanoStation": {"ubiquiti-nanostation-m-xw": "M XW", "ubiquiti-nano-m-xw": "--ignore--",
+    "NanoStation": {"ubiquiti-nanostation-m-xw": "M2/M5 XW", "ubiquiti-nano-m-xw": "--ignore--",
                     "ubiquiti-nanostation-m2-xw": "M2 XW", "ubiquiti-nano-m2-xw": "M2 XW",
                     "ubiquiti-nanostation-m5-xw": "M5 XW", "ubiquiti-nano-m5-xw": "M5 XW"},
     "Rocket": {"ubiquiti-rocket-m": "M", "ubiquiti-rocket-m-xw": "M XW",

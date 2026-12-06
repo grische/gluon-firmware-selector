@@ -32,8 +32,8 @@ module.exports = function parseImages(filenames) {
 
   const source = fs.readFileSync(path.join(root, 'app.js'), 'utf8').replace(
     '  return app;\n}();',
-    '  app.audit = function() { vendormodels_reverse = buildVendorModelsReverse(); loadDirectories(function() {}); return availableImages; };\n  return app;\n}();'
+    '  app.audit = function() { vendormodels_reverse = buildVendorModelsReverse(); loadDirectories(function() {}); setFilteredImages(); return availableImages; };\n  app.search = searchModel;\n  return app;\n}();'
   );
   vm.runInContext(source, context);
-  return { images: context.firmwarewizard.audit(), diagnostics };
+  return { images: context.firmwarewizard.audit(), diagnostics, search: context.firmwarewizard.search };
 };
